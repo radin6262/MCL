@@ -1,9 +1,6 @@
 # MCL
 
-> A modern, open-source Minecraft launcher written in Python.
-
-> **Running MCL from source is intended for developers only.**
-> If you simply want to play Minecraft, **download the latest release from the GitHub Releases page instead.** Running from source may require additional setup and troubleshooting.
+> **This project has been discontinued. Please use [REMC (Rust)](https://github.com/radin6262/remc) instead, as it is the successor to this project.**
 
 ---
 
